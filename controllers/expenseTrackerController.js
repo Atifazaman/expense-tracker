@@ -171,7 +171,7 @@ const getTotals = async (req, res,next) => {
       ];
     }
 
-    // same date filter logic here...
+    
 
     const data = await expensetable.findAll({ where: whereClause });
 
